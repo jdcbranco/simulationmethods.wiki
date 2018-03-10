@@ -1,5 +1,7 @@
 Welcome to the Imperial College London simulation methods wiki!
 
+This is our coursework for the Numerical Simulation methods class at the MSc in Mathematics and Finance (2017).
+
 All the option classes implement the payoff function, and are organized as follows:
 
 ![Options class diagram](https://github.com/jdcbranco/simulationmethods/blob/master/Options.png)
